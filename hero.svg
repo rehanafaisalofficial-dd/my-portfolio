@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" role="img" aria-label="A cute smiling laptop on a desk with a plant, a mug, a play button and code brackets">
+<circle cx="280" cy="262" r="236" fill="#E7ECE3"/>
+<circle cx="440" cy="420" r="58" fill="#F4E04D" fill-opacity="0.55"/>
+<!-- desk -->
+<rect x="40" y="404" width="480" height="20" rx="10" fill="#14201B"/>
+<!-- laptop -->
+<rect x="130" y="168" width="300" height="214" rx="22" fill="#14201B"/>
+<rect x="146" y="184" width="268" height="182" rx="12" fill="#0F2B22"/>
+<ellipse cx="232" cy="258" rx="15" ry="19" fill="#FFFFFF"/>
+<ellipse cx="328" cy="258" rx="15" ry="19" fill="#FFFFFF"/>
+<circle cx="236" cy="252" r="6" fill="#14201B"/>
+<circle cx="332" cy="252" r="6" fill="#14201B"/>
+<ellipse cx="200" cy="292" rx="16" ry="9" fill="#F4B6A8"/>
+<ellipse cx="360" cy="292" rx="16" ry="9" fill="#F4B6A8"/>
+<path d="M256 288Q280 316 304 288" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<path d="M118 382H442a0 0 0 0 1 0 0v8a14 14 0 0 1-14 14H132a14 14 0 0 1-14-14v-8z" fill="#0B7A5F"/>
+<rect x="250" y="382" width="60" height="9" rx="4.5" fill="#075844"/>
+<!-- plant -->
+<path d="M64 366H112L106 404H70Z" fill="#0B7A5F"/>
+<ellipse cx="88" cy="326" rx="12" ry="34" fill="#0B7A5F"/>
+<ellipse cx="66" cy="342" rx="10" ry="26" fill="#7FE0BE" transform="rotate(-30 66 342)"/>
+<ellipse cx="110" cy="342" rx="10" ry="26" fill="#7FE0BE" transform="rotate(30 110 342)"/>
+<!-- mug -->
+<rect x="458" y="344" width="46" height="60" rx="10" fill="#F4E04D"/>
+<path d="M504 358h8a12 12 0 0 1 0 26h-8" fill="none" stroke="#F4E04D" stroke-width="8" stroke-linecap="round"/>
+<path d="M481 387C470 378 470 366 477 366C480 366 481 369 481 369C481 369 482 366 485 366C492 366 492 378 481 387Z" fill="#14201B"/>
+<path d="M472 332q-7-11 0-21M490 332q-7-11 0-21" fill="none" stroke="#55645C" stroke-width="5" stroke-linecap="round"/>
+<!-- floating play badge -->
+<g transform="rotate(-8 80 120)">
+<rect x="44" y="92" width="76" height="54" rx="16" fill="#F4E04D"/>
+<path d="M72 107V131L94 119Z" fill="#14201B" stroke="#14201B" stroke-width="6" stroke-linejoin="round"/>
+</g>
+<!-- floating code badge -->
+<circle cx="478" cy="118" r="40" fill="#14201B"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M464 104L450 118L464 132"/>
+<path d="M492 104L506 118L492 132"/>
+</g>
+<path d="M483 102L473 134" fill="none" stroke="#F4E04D" stroke-width="6" stroke-linecap="round"/>
+<!-- heart -->
+<g transform="translate(272 112) scale(2.2)">
+<path d="M0 10C-18-4-12-18-5-18C-2-18 0-15 0-13C0-15 2-18 5-18C12-18 18-4 0 10Z" fill="#F4B6A8"/>
+</g>
+<!-- sparkles -->
+<path d="M376 60Q379 82 400 85Q379 88 376 110Q373 88 352 85Q373 82 376 60Z" fill="#F4E04D"/>
+<path d="M170 60Q172 74 186 76Q172 78 170 92Q168 78 154 76Q168 74 170 60Z" fill="#0B7A5F"/>
+<path d="M530 250Q532 262 544 264Q532 266 530 278Q528 266 516 264Q528 262 530 250Z" fill="#0B7A5F"/>
+</svg>

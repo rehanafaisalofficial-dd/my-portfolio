@@ -1,0 +1,210 @@
+/* ---------- Colours and basics ---------- */
+:root {
+  --ink: #14201B;        /* dark green-black for text */
+  --paper: #F2F4EF;      /* page background */
+  --soft: #E7ECE3;      /* light panels */
+  --green: #0B7A5F;      /* main brand colour */
+  --yellow: #F4E04D;     /* accent colour */
+  --muted: #55645C;      /* grey text */
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--green); }
+
+.container {
+  width: min(1100px, 100% - 2rem);   /* keeps a gap on small phones */
+  margin: 0 auto;
+}
+
+h1, h2, h3 { line-height: 1.15; margin: 0 0 0.6rem; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+h3 { font-size: 1.3rem; }
+
+.section { padding: 4.5rem 0; }
+.section.alt { background: var(--soft); }
+.section-lead { color: var(--muted); margin: 0 0 2rem; }
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--paper);
+  border-bottom: 2px solid var(--ink);
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.main-nav { display: flex; gap: 1.5rem; }
+.main-nav a { color: var(--ink); text-decoration: none; font-weight: 500; padding: 0.4rem 0; }
+.main-nav a:hover { color: var(--green); }
+
+.menu-button {
+  display: none;               /* only shown on phones */
+  font: inherit;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-block;
+  font: inherit;
+  font-weight: 700;
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
+  border: 2px solid var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+.button.primary { background: var(--green); border-color: var(--green); color: #fff; }
+.button.primary:hover { background: #075844; }
+.button.outline { background: transparent; color: var(--ink); }
+.button.outline:hover { background: var(--yellow); }
+.button-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+/* ---------- Home (hero) ---------- */
+.hero { padding: 3.5rem 0 4rem; }
+.hero-row { display: flex; flex-wrap: wrap; align-items: center; gap: 2.5rem; }
+.hero-text { flex: 1 1 380px; min-width: 0; }
+.hero-image { flex: 1 1 340px; min-width: 0; width: 100%; max-width: 520px; margin: 0 auto; }
+.eyebrow { color: var(--green); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 1rem; }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 32rem; margin: 0 0 1.6rem; }
+
+/* ---------- About ---------- */
+.about-row { display: flex; flex-wrap: wrap; gap: 2rem 4rem; }
+.about-row h2 { flex: 1 1 220px; }
+.about-text { flex: 2 1 380px; min-width: 0; }
+.about-text p { margin: 0; max-width: 38rem; }
+
+/* ---------- Skills ---------- */
+.skills-grid { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.skill-card {
+  flex: 1 1 280px;
+  min-width: 0;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+.skill-card p { color: var(--muted); margin: 0 0 1rem; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chips li { background: var(--yellow); padding: 0.2rem 0.8rem; border-radius: 4px; font-weight: 500; font-size: 0.95rem; }
+
+/* ---------- Work ---------- */
+.work-grid { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.project { flex: 1 1 300px; min-width: 0; }
+.project img,
+.project-art {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: top;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+.project-art {
+  background: #14213D;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0 1.5rem;
+}
+.project-art strong { font-size: 2rem; }
+.project-art span { color: #EAF0FB; }
+.project p { color: var(--muted); margin: 0 0 0.5rem; }
+.project a { font-weight: 700; }
+
+/* ---------- Contact ---------- */
+.contact { background: var(--green); color: #fff; }
+.contact a { color: #fff; }
+.contact-row { display: flex; flex-wrap: wrap; gap: 2.5rem; }
+.contact-info { flex: 1 1 320px; min-width: 0; }
+.contact-line { margin: 0.4rem 0; overflow-wrap: anywhere; }
+
+.contact-form {
+  flex: 1 1 340px;
+  min-width: 0;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+.field { margin-bottom: 1rem; }
+label { display: block; font-weight: 700; margin-bottom: 0.3rem; }
+input, textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.7rem;
+  border: 2px solid #B9C6BE;
+  border-radius: 6px;
+}
+input:focus, textarea:focus { outline: 3px solid var(--yellow); border-color: var(--ink); }
+.field.invalid input, .field.invalid textarea { border-color: #B3261E; }
+.error { color: #B3261E; font-size: 0.95rem; margin: 0.3rem 0 0; min-height: 1.2em; }
+.form-status { margin: 1rem 0 0; font-weight: 700; color: var(--green); }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--ink); color: #B9C6BE; font-size: 0.95rem; }
+.footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; padding: 1.2rem 0; }
+
+/* ---------- Phones ---------- */
+@media (max-width: 760px) {
+  .menu-button { display: inline-block; }
+
+  .main-nav {
+    display: none;                 /* hidden until the Menu button is pressed */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--paper);
+    border-bottom: 2px solid var(--ink);
+    padding: 0.5rem 1rem;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 0.8rem 0; }
+
+  .section { padding: 3rem 0; }
+}

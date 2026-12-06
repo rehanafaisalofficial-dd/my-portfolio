@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rehana | Web Developer and YouTube Automation Freelancer</title>
+  <meta name="description" content="Rehana is a freelance web developer and YouTube automation specialist. She builds business websites, portfolio sites and YouTube channels that run on a schedule.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER: logo and navigation -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#home">
+        <img src="images/logo.png" alt="Rehana logo, the letter R" width="40" height="40">
+        <span>Rehana</span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" class="main-nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">My Skills</a>
+        <a href="#work">My Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-row">
+        <div class="hero-text">
+          <p class="eyebrow">Web developer · YouTube automation</p>
+          <h1>Websites that win clients. Channels that run themselves.</h1>
+          <p class="lead">I'm Rehana. I build business websites and portfolio sites, and I set up YouTube channels that publish on a schedule.</p>
+          <div class="button-row">
+            <a class="button primary" href="#contact">Hire me</a>
+            <a class="button outline" href="#work">See my work</a>
+          </div>
+        </div>
+        <img class="hero-image" src="images/hero.svg" alt="A smiling cartoon laptop on a desk with a plant, a mug, a play button and code brackets" width="560" height="520">
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container about-row">
+        <h2>About Me</h2>
+        <div class="about-text">
+          <p>Hi, I'm Rehana, a freelance web developer and YouTube automation specialist. I hold a master's degree in Zoology from Bahauddin Zakariya University (BZU), completed in 2024. I build clear, fast websites for businesses and for freelancers who need a professional portfolio. I also set up YouTube channels that publish on a schedule with little manual work. I use HTML, CSS and JavaScript, design with Canva and edit videos with CapCut. Tell me what you need and your deadline, and I will reply with a plan and a price.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MY SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>My Skills</h2>
+        <p class="section-lead">What I can do for you.</p>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Web development</h3>
+            <p>Business websites and portfolio sites that look good on a phone.</p>
+            <ul class="chips">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Responsive design</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>YouTube automation</h3>
+            <p>Channel setup and a repeatable workflow from script to upload.</p>
+            <ul class="chips">
+              <li>Channel setup</li>
+              <li>Scripts</li>
+              <li>Editing</li>
+              <li>Upload scheduling</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Design and video</h3>
+            <p>Simple branding and short videos to introduce you or your business.</p>
+            <ul class="chips">
+              <li>Canva</li>
+              <li>CapCut</li>
+              <li>Logo design</li>
+              <li>Social media posts</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MY WORK (3 projects) -->
+    <section id="work" class="section">
+      <div class="container">
+        <h2>My Work</h2>
+        <p class="section-lead">Three things I have made.</p>
+        <div class="work-grid">
+
+          <article class="project">
+            <img src="images/mzg-connect.jpg" alt="MZG Connect website on a phone: a local business directory for Muzaffargarh" width="480" height="600" loading="lazy">
+            <h3>MZG Connect</h3>
+            <p>A local business directory for Muzaffargarh with search, category filters and business details.</p>
+            <a href="https://bright-faun-455305.netlify.app" target="_blank" rel="noopener">View live site</a>
+          </article>
+
+          <article class="project">
+            <div class="project-art" role="img" aria-label="Smart Academy title card">
+              <strong>Smart Academy</strong>
+              <span>Online courses from Digital Muzaffargarh</span>
+            </div>
+            <h3>Smart Academy</h3>
+            <p>A website for an online academy with a course list, FAQ and an admission form with validation.</p>
+            <!-- TODO: put your published Smart Academy link in the href below -->
+            <a href="#" target="_blank" rel="noopener">View live site</a>
+          </article>
+
+          <article class="project">
+            <img src="images/instagram-post.jpg" alt="Instagram post by Rehana listing business websites, portfolio websites and YouTube automation" width="640" height="640" loading="lazy">
+            <h3>Personal brand kit</h3>
+            <p>My logo, an Instagram post and a 30 second intro video, designed to introduce my services.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT (form is checked before it is sent) -->
+    <section id="contact" class="section contact">
+      <div class="container contact-row">
+        <div class="contact-info">
+          <h2>Let's work together</h2>
+          <p>Tell me about your project. I reply with a plan and a price.</p>
+          <p class="contact-line">Email: <strong>rehanafaisalofficial@gmail.com</strong></p>
+          <p class="contact-line">LinkedIn: <a href="https://www.linkedin.com/in/rehana-rehana-03b863370" target="_blank" rel="noopener">Rehana on LinkedIn</a></p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name">
+            <p class="error" id="nameError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email">
+            <p class="error" id="emailError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <p class="error" id="messageError" aria-live="polite"></p>
+          </div>
+          <button class="button primary" type="submit">Send message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year">2026</span> Rehana</span>
+      <span>Web developer · YouTube automation</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
